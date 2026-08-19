@@ -77,6 +77,9 @@ class MainActivity : AppCompatActivity() {
             tvScoreTeamB.text = scoreTeamB.toString()
 
             val matchWinner = getMatchWinner(scoreTeamA, scoreTeamB)
+
+            val alertMessage = getSystemMessage(scoreTeamA, scoreTeamB, matchWinner)
+            tvAlertMessage.text = alertMessage
         }
     }
 }
