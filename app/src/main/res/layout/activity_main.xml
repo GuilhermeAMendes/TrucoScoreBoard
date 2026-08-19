@@ -56,5 +56,43 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/btnPlusOneA" />
 
+    <TextView
+        android:id="@+id/tvTeamB"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Equipe B"
+        android:textSize="24sp"
+        android:layout_marginTop="16dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnPlusThreeA" />
+
+    <TextView
+        android:id="@+id/tvScoreTeamB"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0"
+        android:textSize="48sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvTeamB" />
+
+    <Button
+        android:id="@+id/btnPlusOneB"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="+1 Ponto"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvScoreTeamB" />
+
+    <Button
+        android:id="@+id/btnPlusThreeB"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="+3 Pontos"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnPlusOneB" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
