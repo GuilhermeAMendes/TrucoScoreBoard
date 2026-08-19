@@ -4,14 +4,14 @@ import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
 import br.edu.ifsp.scl.sc3034119.trucoscoreboard.databinding.ActivityMainBinding
 
+private const val LIMIT_OF_POINTS = 12
+private const val HAND_OF_ELEVEN = 11
+
 class MainActivity : AppCompatActivity() {
 
     private val activityMainBinding: ActivityMainBinding by lazy {
         ActivityMainBinding.inflate(layoutInflater)
     }
-
-    private val LIMIT_OF_POINTS = 12
-    private val HAND_OF_ELEVEN = 11
 
     private var scoreTeamA = 0
     private var scoreTeamB = 0
