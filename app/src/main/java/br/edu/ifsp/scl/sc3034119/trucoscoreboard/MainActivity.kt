@@ -38,4 +38,14 @@ class MainActivity : AppCompatActivity() {
             else -> null
         }
     }
+
+    private fun getSystemMessage(scoreOne: Int, scoreTwo: Int, matchWinner: String?): String {
+        return when {
+            matchWinner != null -> "Vencedor: $matchWinner!"
+            scoreOne == HAND_OF_ELEVEN && scoreTwo == HAND_OF_ELEVEN -> "Mão de Ferro! (Ambas com 11)"
+            scoreOne == HAND_OF_ELEVEN -> "Equipe A na Mão de 11!"
+            scoreTwo == HAND_OF_ELEVEN -> "Equipe B na Mão de 11!"
+            else -> ""
+        }
+    }
 }
