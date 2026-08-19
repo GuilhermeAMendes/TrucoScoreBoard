@@ -31,4 +31,12 @@ class MainActivity : AppCompatActivity() {
         scoreTeamA = 0
         scoreTeamB = 0
     }
+
+    private fun getMatchWinner(scoreOne: Int, scoreTwo: Int): String? {
+        return when {
+            scoreOne >= LIMIT_OF_POINTS -> "Equipe A"
+            scoreTwo >= LIMIT_OF_POINTS -> "Equipe B"
+            else -> null
+        }
+    }
 }
