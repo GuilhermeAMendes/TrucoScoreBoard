@@ -1,5 +1,6 @@
 package br.edu.ifsp.scl.sc3034119.trucoscoreboard
 
+import android.graphics.Color
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
 import br.edu.ifsp.scl.sc3034119.trucoscoreboard.databinding.ActivityMainBinding
@@ -85,6 +86,13 @@ class MainActivity : AppCompatActivity() {
 
             val alertMessage = getSystemMessage(scoreTeamA, scoreTeamB, matchWinner)
             tvAlertMessage.text = alertMessage
+
+            if (matchWinner != null) {
+                tvAlertMessage.setTextColor(Color.GREEN)
+            } else {
+                tvAlertMessage.setTextColor(Color.RED)
+            }
+
         }
     }
 }
