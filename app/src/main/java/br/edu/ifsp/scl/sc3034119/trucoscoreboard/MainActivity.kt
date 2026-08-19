@@ -22,4 +22,9 @@ class MainActivity : AppCompatActivity() {
         enableEdgeToEdge()
         setContentView(activityMainBinding.root)
     }
+
+    private fun calculateNewScore(currentScore: Int, pointsToAdd: Int): Int {
+        return minOf(currentScore + pointsToAdd, LIMIT_OF_POINTS)
+    }
+
 }
