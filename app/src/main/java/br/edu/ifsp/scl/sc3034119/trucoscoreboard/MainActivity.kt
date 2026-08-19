@@ -1,7 +1,6 @@
 package br.edu.ifsp.scl.sc3034119.trucoscoreboard
 
 import android.os.Bundle
-import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import br.edu.ifsp.scl.sc3034119.trucoscoreboard.databinding.ActivityMainBinding
 
@@ -20,6 +19,29 @@ class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(activityMainBinding.root)
+
+        with(activityMainBinding) {
+
+            btnPlusOneA.setOnClickListener {
+                scoreTeamA = calculateNewScore(scoreTeamA, 1)
+            }
+
+            btnPlusThreeA.setOnClickListener {
+                scoreTeamA = calculateNewScore(scoreTeamA, 3)
+            }
+
+            btnPlusOneB.setOnClickListener {
+                scoreTeamB = calculateNewScore(scoreTeamB, 1)
+            }
+
+            btnPlusThreeB.setOnClickListener {
+                scoreTeamB = calculateNewScore(scoreTeamB, 3)
+            }
+
+            btnReset.setOnClickListener {
+                resetPoints()
+            }
+        }
     }
 
     private fun calculateNewScore(currentScore: Int, pointsToAdd: Int): Int {
