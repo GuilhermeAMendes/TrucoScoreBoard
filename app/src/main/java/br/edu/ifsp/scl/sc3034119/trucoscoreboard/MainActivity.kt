@@ -83,15 +83,22 @@ class MainActivity : AppCompatActivity() {
             tvScoreTeamB.text = scoreTeamB.toString()
 
             val matchWinner = getMatchWinner(scoreTeamA, scoreTeamB)
+            val isEndGame = matchWinner != null
 
             val alertMessage = getSystemMessage(scoreTeamA, scoreTeamB, matchWinner)
             tvAlertMessage.text = alertMessage
 
-            if (matchWinner != null) {
+            if (isEndGame) {
                 tvAlertMessage.setTextColor(Color.GREEN)
             } else {
                 tvAlertMessage.setTextColor(Color.RED)
             }
+
+            val isActionsEnabled = !isEndGame
+            btnPlusOneA.isEnabled = isActionsEnabled
+            btnPlusThreeA.isEnabled = isActionsEnabled
+            btnPlusOneB.isEnabled = isActionsEnabled
+            btnPlusThreeB.isEnabled = isActionsEnabled
 
         }
     }
