@@ -70,4 +70,13 @@ class MainActivity : AppCompatActivity() {
             else -> ""
         }
     }
+
+    private fun drawingInformation(){
+        with(activityMainBinding){
+            tvScoreTeamA.text = scoreTeamA.toString()
+            tvScoreTeamB.text = scoreTeamB.toString()
+
+            val matchWinner = getMatchWinner(scoreTeamA, scoreTeamB)
+        }
+    }
 }
