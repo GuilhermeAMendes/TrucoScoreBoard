@@ -27,4 +27,8 @@ class MainActivity : AppCompatActivity() {
         return minOf(currentScore + pointsToAdd, LIMIT_OF_POINTS)
     }
 
+    private fun resetPoints() {
+        scoreTeamA = 0
+        scoreTeamB = 0
+    }
 }
