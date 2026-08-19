@@ -24,22 +24,27 @@ class MainActivity : AppCompatActivity() {
 
             btnPlusOneA.setOnClickListener {
                 scoreTeamA = calculateNewScore(scoreTeamA, 1)
+                drawingInformation()
             }
 
             btnPlusThreeA.setOnClickListener {
                 scoreTeamA = calculateNewScore(scoreTeamA, 3)
+                drawingInformation()
             }
 
             btnPlusOneB.setOnClickListener {
                 scoreTeamB = calculateNewScore(scoreTeamB, 1)
+                drawingInformation()
             }
 
             btnPlusThreeB.setOnClickListener {
                 scoreTeamB = calculateNewScore(scoreTeamB, 3)
+                drawingInformation()
             }
 
             btnReset.setOnClickListener {
                 resetPoints()
+                drawingInformation()
             }
         }
     }
